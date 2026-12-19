@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eftalor.github.io/sitemap.xml
